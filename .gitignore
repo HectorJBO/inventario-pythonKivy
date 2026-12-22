@@ -1,0 +1,4 @@
+database/
+ivan.db
+__pycache__/
+*.xlsx
