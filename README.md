@@ -1,4 +1,4 @@
 ## Moto servicios A y N
 
 Este es un Proyecto de inventario y facturacion para un taller de motos de momento se maneja 
-pero tengo pensado guardarlo en la nube
+de manera local, pero tengo pensado guardarlo en la nube

@@ -1,4 +1,4 @@
-from models.Models import Productos, sess
+from app.models.Models import Productos, sess
 import pandas as pd
 
 def exportacion_excel():
@@ -13,4 +13,4 @@ def exportacion_excel():
 
     df = pd.DataFrame(data)
     df.to_excel("Repuestos.xlsx",index=False)
-    print("reporte exitoso")
+    print("reporte exitoso")screens

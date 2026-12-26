@@ -4,9 +4,11 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-sqlalchemy = "*"
 pandas = "*"
 kivy = "*"
+fastapi = {extras = ["standard"], version = "*"}
+uvicorn = "*"
+sqlalchemy = "*"
 
 [dev-packages]
 
